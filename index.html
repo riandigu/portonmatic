@@ -1632,8 +1632,8 @@ document.querySelector('.mini-next').addEventListener('click', () => {
       /* Medidas */
 
       const medidasTexto = t.match(
-        /(\d+(?:[.,]\d+)?)\s*(?:metros|metro|m|m.|mt.)\s*(?:de\s*)?(?:ancho)?\s*(?:por|x|×)\s*(\d+(?:[.,]\d+)?)\s*(?:metros|metro|m|m.|mt.)/
-      );
+  /(\d+(?:[.,]\d+)?)\s*(?:metros?|m|mts?\.?)?\s*(?:(?:de\s*)?(?:ancho|largo))?\s*(?:por|x|×)\s*(\d+(?:[.,]\d+)?)\s*(?:metros?|m|mts?\.?)?\s*(?:(?:de\s*)?(?:alto|altura))?/
+);
 
       if (medidasTexto && !tieneDato("Medidas indicadas:")) {
 
